@@ -1,9 +1,9 @@
 {
- "build": 66,
+ "build": 70,
  "base": 1,
  "version": "0.0.5",
- "taille": 2868756,
- "sha256": "7d8ab2b48e2e7c49371d0b50d70fa68698660c82823e4ed9a21b962f3a8966d1",
+ "taille": 2869012,
+ "sha256": "7bf1a52b1be541f32df53718b880b8f9b5ea9a919f540add86b5048fa5e875e4",
  "application": "https://github.com/Ginkyo111/island-apocalypse/releases/latest",
- "signature": "j3jkeVNDbMPoRzgbCy/9otgtkpdHFuMRbixvZIJTIcFrHEJ292+McRSHoEnJllqDHBo7Ez0k4h1gs947FT65Z4IxAJosVgwZzLcoUmN7Cg542FKuVEUmI+15eqY4RaghDcGovn6YXxQOEPa1npw7ZDBfCQuMx+LlisioU7r3m+7BoyHItZweQqQNWk0ZyjsLHUtB8MHUcm2FUjyV6QMvFEOsXgziixGj5E49B7RE164nfn7G9JoGQlo+7vxZpAirYdokmErjQQ0C5jHyyml8wwntS04+EXw31rfvdwSaDW4m79SzpH453qMtjDfXoNOpf6OOn/wvJ8k46pqyoLK2Fg=="
+ "signature": "LMLks7bgHZaG86sX+BD3XqdhkB6IgkRPJHu4vCwMNiz2JQCmCVAANzkZ7bXl2DYvR0+SyYEv4RakV1Uvtc4DU3Ph5an/m9x9Dwr3HTruWXC7xtcY40y6Wln+sOuHBAuFaohd5LkyGj92C2PHf1xCcidKz+uEvktdfLDvyt6SQreC6auijbFgx+kqOmlR4vsRKyARqn08yxqMTG/qYLYNToxZTAdVXgttqJcUJlyGA1jqHiJl8iJ6eNAbAMi+i+Dy17hqzKoLcRZITf76LKKDx4Kvc6vZqamazpZmFGHpa/o6WxLbo0utYUEhNpbVveX25agepOfvzQO52fCFStPqbA=="
 }
